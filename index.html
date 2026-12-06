@@ -20,6 +20,10 @@
   .card { background: #151b34; border: 1px solid #2a3260; border-radius: 14px; padding: 20px; }
   .video { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 14px; }
   .video iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+  .gallery { display: flex; gap: 14px; overflow-x: auto; padding-bottom: 12px; scroll-snap-type: x mandatory; }
+  .gallery img { height: 440px; width: auto; border-radius: 16px; border: 1px solid #2a3260; scroll-snap-align: start; flex: 0 0 auto; }
+  .price { text-align: center; background: #151b34; border: 1px solid #5b2a9e; border-radius: 18px; padding: 30px 20px; }
+  .price .big { font-size: 2.2rem; font-weight: bold; color: #fff; }
   ol, ul { padding-left: 22px; }
   li { margin-bottom: 8px; }
   details { background: #151b34; border: 1px solid #2a3260; border-radius: 10px; padding: 14px 18px; margin-bottom: 10px; }
@@ -28,32 +32,55 @@
 </style>
 </head>
 <body>
- 
+
 <header>
   <h1>Secondo Cervello</h1>
   <p>Il tuo assistente personale sempre in tasca. Organizza idee, note e impegni con l'aiuto dell'intelligenza artificiale.</p>
   <a class="btn btn-main" href="LINK_APK">Scarica l'app</a>
   <a class="btn btn-sec" href="#video">Guarda come funziona</a>
 </header>
- 
+
 <section id="cos-e">
   <h2>Cos'è Secondo Cervello</h2>
   <p>Un assistente personale che ti aiuta a ricordare, organizzare e decidere meglio. Scrivi note, ricevi suggerimenti dal coach IA e tieni tutto in un unico posto.</p>
   <div class="cards">
     <div class="card"><strong>Note rapide</strong><br>Scrivi e ritrova tutto in un attimo.</div>
     <div class="card"><strong>Coach IA</strong><br>Suggerimenti pensati per te.</div>
-    <div class="card"><strong>Sempre con te</strong><br>Si installa come app sul telefono.</div>
+    <div class="card"><strong>Sempre con te</strong><br>Si installa direttamente sul tuo telefono Android.</div>
     <div class="card"><strong>Semplice</strong><br>Veloce da usare fin dal primo giorno.</div>
   </div>
 </section>
- 
+
+<section id="screenshot">
+  <h2>Guarda l'app</h2>
+  <div class="gallery">
+    <img src="shared%20image.jpg" alt="Schermata di Secondo Cervello">
+    <img src="shared%20image%20(1).jpg" alt="Schermata di Secondo Cervello">
+    <img src="shared%20image%20(2).jpg" alt="Schermata di Secondo Cervello">
+    <img src="shared%20image%20(3).jpg" alt="Schermata di Secondo Cervello">
+    <img src="shared%20image%20(4).jpg" alt="Schermata di Secondo Cervello">
+    <img src="shared%20image%20(5).jpg" alt="Schermata di Secondo Cervello">
+    <img src="shared%20image%20(6).jpg" alt="Schermata di Secondo Cervello">
+  </div>
+</section>
+
 <section id="video">
   <h2>Guarda come funziona</h2>
   <div class="video">
-    <iframe src="https://www.youtube.com/embed/3AqRF7Ui1Ow" title="Video tutorial" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/3AqRF7Ui1Ow"Video tutorial" allowfullscreen></iframe>
   </div>
 </section>
- 
+
+<section id="prezzi">
+  <h2>Prezzo</h2>
+  <div class="price">
+    <p>Prova gratuita di 30 giorni</p>
+    <p class="big">poi 5,99 € al mese</p>
+    <br>
+    <a class="btn btn-main" href="LINK_APK">Inizia la prova gratuita</a>
+  </div>
+</section>
+
 <section id="uso">
   <h2>Come si usa</h2>
   <ol>
@@ -64,7 +91,7 @@
     <li>Chiedi un suggerimento al coach IA.</li>
   </ol>
 </section>
- 
+
 <section id="consigli">
   <h2>Suggerimenti</h2>
   <ul>
@@ -73,24 +100,24 @@
     <li>Rivedi le tue note una volta a settimana.</li>
   </ul>
 </section>
- 
+
 <section id="novita">
   <h2>Note e novità</h2>
   <p>Versione attuale: 1.0. Qui scriverai gli aggiornamenti e i problemi noti.</p>
 </section>
- 
+
 <section id="faq">
   <h2>Domande frequenti</h2>
-  <details><summary>È gratis?</summary><p>Puoi provarla gratis 30 gg poi 5.99 euro al Mese.</p></details>
-  <details><summary>Funziona su iPhone?</summary><p>No l'app funziona solo su Android.</p></details>
+  <details><summary>È gratis?</summary><p>Puoi provarla gratis per 30 giorni, poi costa 5,99 euro al mese.</p></details>
+  <details><summary>Funziona su iPhone?</summary><p>No, al momento l'app è disponibile solo per Android.</p></details>
   <details><summary>Perché Android mi avvisa durante l'installazione?</summary><p>Perché l'app non arriva dal Play Store. È normale per i file scaricati direttamente.</p></details>
   <details><summary>Come ricevo gli aggiornamenti?</summary><p>Torna su questa pagina e scarica l'ultima versione.</p></details>
 </section>
- 
+
 <footer>
   <p>Supporto: <a href="mailto:tuamail@esempio.it">tuamail@esempio.it</a></p>
   <p>© 2026 Secondo Cervello</p>
 </footer>
- 
+
 </body>
 </html>
