@@ -35,6 +35,16 @@
   details { background: #151b34; border: 1px solid #2a3260; border-radius: 10px; padding: 14px 18px; margin-bottom: 10px; }
   summary { cursor: pointer; font-weight: bold; }
   footer { text-align: center; padding: 40px 20px; color: #8890b8; border-top: 1px solid #2a3260; }
+
+   section { opacity: 0; transform: translateY(40px); transition: opacity 0.9s ease, transform 0.9s ease; }
+  section.visibile { opacity: 1; transform: translateY(0); }
+  .card { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+  .card:hover { transform: translateY(-6px); box-shadow: 0 10px 30px rgba(110, 80, 255, 0.35); }
+  .btn { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+  .btn:hover { transform: scale(1.05); box-shadow: 0 6px 24px rgba(79, 140, 255, 0.5); }
+  .gallery img { transition: transform 0.3s ease; }
+  .gallery img:hover { transform: scale(1.03); }
+ 
 </style>
 </head>
 <body>
@@ -132,5 +142,15 @@
   <p>© 2026 Secondo Cervello</p>
 </footer>
 
+<script>
+  var sezioni = document.querySelectorAll('section');
+  var osservatore = new IntersectionObserver(function (voci) {
+    voci.forEach(function (voce) {
+      if (voce.isIntersecting) { voce.target.classList.add('visibile'); }
+    });
+  }, { threshold: 0.12 });
+  sezioni.forEach(function (s) { osservatore.observe(s); });
+</script>
+ 
 </body>
 </html>
