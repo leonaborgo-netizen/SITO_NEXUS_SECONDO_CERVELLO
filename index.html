@@ -73,6 +73,16 @@
   @media (max-width: 700px) { .menu { padding: 12px 16px; } .menu .voci { gap: 14px; } .menu .voci .facoltativa { display: none; } }
 
 
+  .telefono { width: 260px; height: 500px; margin: 44px auto 0; border: 10px solid #0d0d12; border-radius: 42px; background: linear-gradient(160deg, #1b2250, #3a1f6e); box-shadow: 0 0 0 2px #3a3f5c, 0 25px 60px rgba(0,0,0,0.6), 0 0 60px rgba(110,80,255,0.35); position: relative; overflow: hidden; text-align: left; }
+  .telefono .tacca { width: 90px; height: 22px; background: #0d0d12; border-radius: 0 0 14px 14px; margin: 0 auto; }
+  .telefono .ora { text-align: center; font-size: 3rem; font-weight: bold; color: #fff; margin-top: 50px; }
+  .telefono .data { text-align: center; color: #c7b8ff; font-size: 0.9rem; }
+  .notifica { position: absolute; top: 210px; left: 12px; right: 12px; background: rgba(255,255,255,0.14); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2); border-radius: 16px; padding: 12px 14px; opacity: 0; }
+  .notifica .app { font-size: 0.75rem; color: #c7b8ff; font-weight: bold; margin-bottom: 4px; }
+  .notifica .testo { font-size: 0.9rem; color: #fff; line-height: 1.35; }
+  .notifica.entra { animation: scendi 3.6s ease forwards; }
+  @keyframes scendi { 0% { opacity: 0; transform: translateY(-40px); } 12% { opacity: 1; transform: translateY(0); } 85% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; transform: translateY(-12px); } }
+
 </style>
 </head>
 <body>
@@ -96,7 +106,18 @@
   <a class="btn btn-main" href="LINK_APK">Scarica l'app</a>
   <a class="btn btn-sec" href="#video">Guarda come funziona</a>
   <p class="sub">Prova gratuita di 30 giorni</p>
-</header>
+
+   <div class="telefono">
+    <div class="tacca"></div>
+    <div class="ora">9:41</div>
+    <div class="data">lunedì</div>
+    <div class="notifica" id="notifica">
+      <div class="app">SECONDO CERVELLO</div>
+      <div class="testo" id="notifica-testo"></div>
+    </div>
+  </div>
+ 
+ </header>
  
 <section id="cos-e">
   <h2>Cos'è Secondo Cervello</h2>
@@ -212,5 +233,26 @@
   sezioni.forEach(function (s) { osservatore.observe(s); });
 </script>
  
+<script>
+  var notifiche = [
+    'Promemoria: chiama il dentista alle 15',
+    'Idea salvata: regalo per l\'anniversario',
+    'Coach IA: oggi hai 3 impegni, inizia dal più importante',
+    'Non dimenticare: bollette in scadenza venerdì'
+  ];
+  var indice = 0;
+  var box = document.getElementById('notifica');
+  var testo = document.getElementById('notifica-testo');
+  function mostraNotifica() {
+    box.classList.remove('entra');
+    void box.offsetWidth;
+    testo.textContent = notifiche[indice];
+    box.classList.add('entra');
+    indice = (indice + 1) % notifiche.length;
+  }
+  mostraNotifica();
+  setInterval(mostraNotifica, 3800);
+</script>
+
 </body>
 </html>
