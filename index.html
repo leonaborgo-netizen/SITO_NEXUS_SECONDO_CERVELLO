@@ -83,6 +83,15 @@
   .notifica.entra { animation: scendi 3.6s ease forwards; }
   @keyframes scendi { 0% { opacity: 0; transform: translateY(-40px); } 12% { opacity: 1; transform: translateY(0); } 85% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; transform: translateY(-12px); } }
 
+  .passi { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin-top: 24px; }
+  .passo { position: relative; text-align: center; background: rgba(21,27,52,0.85); border: 1px solid #2a3260; border-radius: 20px; padding: 40px 20px 28px; transition: transform 0.3s ease, box-shadow 0.3s ease; }
+  .passo:hover { transform: translateY(-6px); box-shadow: 0 12px 34px rgba(110,80,255,0.35); }
+  .passo .numero { position: absolute; top: -20px; left: 50%; transform: translateX(-50%); width: 44px; height: 44px; line-height: 44px; border-radius: 50%; background: linear-gradient(135deg, #4f8cff, #8a5cff); color: #fff; font-weight: bold; font-size: 1.2rem; box-shadow: 0 6px 18px rgba(79,140,255,0.5); }
+  .passo .icona { font-size: 2.6rem; margin-bottom: 10px; }
+  .passo h3 { color: #fff; margin-bottom: 8px; font-size: 1.2rem; }
+  .passo p { color: #c9cff0; font-size: 0.95rem; }
+
+ 
 </style>
 </head>
 <body>
@@ -177,14 +186,28 @@
 </section>
 
 <section id="uso">
-  <h2>Come si usa</h2>
-  <ol>
-    <li>Scarica il file dal pulsante Scarica l'app.</li>
-    <li>Aprilo sul telefono e consenti l'installazione da fonti esterne quando richiesto.</li>
-    <li>Apri Secondo Cervello e crea il tuo profilo.</li>
-    <li>Scrivi la tua prima nota.</li>
-    <li>Chiedi un suggerimento al coach IA.</li>
-  </ol>
+  <h2>Come funziona</h2>
+  <p>Tre passi, e non dimentichi più niente.</p>
+  <div class="passi">
+    <div class="passo">
+      <div class="numero">1</div>
+      <div class="icona">📲</div>
+      <h3>Scarica l'app</h3>
+      <p>Installala sul tuo telefono Android e crea il tuo profilo in un minuto.</p>
+    </div>
+    <div class="passo">
+      <div class="numero">2</div>
+      <div class="icona">💡</div>
+      <h3>Scrivi la tua idea</h3>
+      <p>Note, impegni, promemoria: annota tutto quello che ti passa per la testa.</p>
+    </div>
+    <div class="passo">
+      <div class="numero">3</div>
+      <div class="icona">🔔</div>
+      <h3>L'app te la ricorda</h3>
+      <p>Al momento giusto ricevi la notifica, e il coach IA ti aiuta a organizzarti.</p>
+    </div>
+  </div>
 </section>
 
 <section id="consigli">
